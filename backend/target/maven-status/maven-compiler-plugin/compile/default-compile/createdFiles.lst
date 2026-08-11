@@ -1,0 +1,7 @@
+com\example\cvtailor\util\DocxUtils.class
+com\example\cvtailor\service\CvService.class
+com\example\cvtailor\controller\CvController.class
+com\example\cvtailor\ollama\OllamaClient.class
+com\example\cv_tailor\CvTailorApplication$1.class
+com\example\cvtailor\TestController.class
+com\example\cv_tailor\CvTailorApplication.class
